@@ -6,16 +6,7 @@
 Spring Boot를 사용하여 웹 애플리케이션의 기본 동작 구조를 실습하고,  
 정적 컨텐츠, MVC, API 방식의 차이를 비교 정리한 프로젝트입니다.
 
----
 
-## 개발 환경
-
-- IDE: IntelliJ IDEA
-- Build Tool: Gradle
-- Java: 17
-- Dependencies
-  - Spring Web
-  - Thymeleaf
 
 ---
 
